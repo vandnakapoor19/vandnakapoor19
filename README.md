@@ -4,16 +4,12 @@
 
 🔭 I’m a **Full Stack Software Engineer** with over 8 years of experience building scalable web applications with **PHP, Laravel, React, and REST APIs**.<br>
 💻 Most recently, I’ve been building product features and backend services with Laravel and React, taking work from requirements and design through deployment and production support.<br>
-🤖 I recently completed a course in **Agentic AI** and am applying what I learned by building hands-on projects with **Python, FastAPI, and React**.<br>
-🚀 I’m currently building **[AI Finance Assistant](https://github.com/vandnakapoor19/ai_finance_assistant)**, an app that helps beginners understand personal finance. I started with a conversational Finance Q&A assistant and am exploring how specialized agents could support tasks like goal planning and portfolio education.<br>
-🌱 I’m currently working on Multi-Agent Systems, MCP, LangGraph pipelines and LLMOps
-👯 I’m looking to collaborate on Agentic AI, Multi-Agent Systems, Generative AI, Cloud Architecture and Backend Development
-🏢 At **ASRC Federal**, I built REST APIs and a reporting platform that automated report generation from multiple data sources. I also improved React applications, integrated Oracle databases, and modernized legacy applications.<br>
-🌐 At **Camunda**, I built features for customer-facing websites, improved site performance, and integrated Google Analytics, Google Tag Manager, and HubSpot.<br>
-🛠️ Earlier in my career, I built applications for healthcare, finance, and examination systems, along with APIs and third-party integrations for mobile platforms.<br>
-🤝 I enjoy breaking down complex business requirements and working with product managers, designers, QA engineers, and developers to turn them into software that’s easy to maintain.<br>
-🤖 I use GitHub Copilot, Claude, and ChatGPT in my development workflow. I’m also building agentic AI prototypes with **Python, FastAPI, and React** and sharing what I learn along the way.<br>
-💼 I’m actively seeking **Agentic AI Developer** and **AI Application Engineer** roles where I can apply my full-stack experience to building AI-powered applications. I’m also open to **Full Stack Software Engineer** roles focused on Laravel and React.
+🤖 I completed an **Agentic AI** course and am applying what I learned by building projects with Python, FastAPI, and React.<br>
+🚀 I’m building [AI Finance Assistant](https://github.com/vandnakapoor19/ai_finance_assistant), a conversational app that helps beginners understand personal finance.<br>
+🌱 I’m exploring multi-agent systems, MCP, LangGraph, and LLMOps.<br>
+💻 I bring **8+ years of full-stack experience** building web applications and APIs with PHP, Laravel, and React.<br>
+🏢 At ASRC Federal, I built APIs and automated reporting across multiple data sources. At Camunda, I improved website performance and integrated analytics tools.<br>
+💼 I’m primarily seeking **Agentic AI Developer** and **AI Application Engineer** roles. I’m also open to full-stack roles focused on Laravel and React.
 
 
 ## 🚀 Featured Project
