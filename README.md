@@ -65,11 +65,6 @@ A work-in-progress app that helps beginners understand personal finance. Its fir
 
 ![Vandna's GitHub stats](https://github-readme-stats.vercel.app/api?username=vandnakapoor19&show_icons=true&theme=dark)
 
-**Full-stack engineering**  
-PHP · Laravel · JavaScript · Next.js · REST APIs · GraphQL · MySQL · PostgreSQL · Oracle · Docker · Git · AWS S3
-**AI-assisted development**  
-GitHub Copilot · Claude · ChatGPT
-
 ## 🌱 What I’m Exploring
 
 - Designing AI agents for practical, everyday tasks
