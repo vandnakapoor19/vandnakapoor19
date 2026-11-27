@@ -49,7 +49,17 @@ A work-in-progress app that helps beginners understand personal finance. Its fir
 ![Git](https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white)
 ![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=plastic&logo=amazons3&logoColor=white)
 
-**Currently exploring** · Multi-agent systems · MCP · LangGraph · LLMOps
+**Currently Exploring · Agentic AI**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=plastic&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=plastic)
+![MCP](https://img.shields.io/badge/MCP-24292F?style=plastic)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent%20Systems-6D28D9?style=plastic)
+![LLMOps](https://img.shields.io/badge/LLMOps-475569?style=plastic)
+
+**Cloud & Dev Tools**  
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=plastic&logo=amazons3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white)
 
 ## 📊 GitHub Stats
 
