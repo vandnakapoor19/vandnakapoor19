@@ -6,7 +6,8 @@
 💻 Most recently, I’ve been building product features and backend services with Laravel and React, taking work from requirements and design through deployment and production support.<br>
 🤖 I recently completed a course in **Agentic AI** and am applying what I learned by building hands-on projects with **Python, FastAPI, and React**.<br>
 🚀 I’m currently building **[AI Finance Assistant](https://github.com/vandnakapoor19/ai_finance_assistant)**, an app that helps beginners understand personal finance. I started with a conversational Finance Q&A assistant and am exploring how specialized agents could support tasks like goal planning and portfolio education.<br>
-🌱 I’m interested in how agents choose tools, manage context, and handle tasks that take more than one step. I share what works and what I’d change as I build.<br>
+🌱 I’m currently working on Multi-Agent Systems, MCP, LangGraph pipelines and LLMOps
+👯 I’m looking to collaborate on Agentic AI, Multi-Agent Systems, Generative AI, Cloud Architecture and Backend Development
 🏢 At **ASRC Federal**, I built REST APIs and a reporting platform that automated report generation from multiple data sources. I also improved React applications, integrated Oracle databases, and modernized legacy applications.<br>
 🌐 At **Camunda**, I built features for customer-facing websites, improved site performance, and integrated Google Analytics, Google Tag Manager, and HubSpot.<br>
 🛠️ Earlier in my career, I built applications for healthcare, finance, and examination systems, along with APIs and third-party integrations for mobile platforms.<br>
