@@ -12,7 +12,8 @@
 🛠️ Earlier in my career, I built applications for healthcare, finance, and examination systems, along with APIs and third-party integrations for mobile platforms.<br>
 🤝 I enjoy breaking down complex business requirements and working with product managers, designers, QA engineers, and developers to turn them into software that’s easy to maintain.<br>
 🤖 I use GitHub Copilot, Claude, and ChatGPT in my development workflow. I’m also building agentic AI prototypes with **Python, FastAPI, and React** and sharing what I learn along the way.<br>
-💼 I’m open to **Full Stack Software Engineer** roles where I can bring my Laravel and React experience to a collaborative team.
+💼 I’m actively seeking **Agentic AI Developer** and **AI Application Engineer** roles where I can apply my full-stack experience to building AI-powered applications. I’m also open to **Full Stack Software Engineer** roles focused on Laravel and React.
+
 
 ## 🚀 Featured Project
 
