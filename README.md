@@ -1,29 +1,43 @@
 # Hi, I’m Vandna Kapoor 👋
 
-I’m building agentic AI projects with Python, FastAPI, and React.
-I share what I learn as I turn ideas into working prototypes.
+## 💫 About Me
 
-## 🚀 Featured project
+🔭 I’m a **Full Stack Software Engineer** with over 8 years of experience building scalable web applications with **PHP, Laravel, React, and REST APIs**.<br>
+💻 Most recently, I’ve been building product features and backend services with Laravel and React, taking work from requirements and design through deployment and production support.<br>
+🏢 At **ASRC Federal**, I built REST APIs and a reporting platform that automated report generation from multiple data sources. I also improved React applications, integrated Oracle databases, and modernized legacy applications.<br>
+🌐 At **Camunda**, I built features for customer-facing websites, improved site performance, and integrated Google Analytics, Google Tag Manager, and HubSpot.<br>
+🛠️ Earlier in my career, I built applications for healthcare, finance, and examination systems, along with APIs and third-party integrations for mobile platforms.<br>
+🤝 I enjoy breaking down complex business requirements and working with product managers, designers, QA engineers, and developers to turn them into software that’s easy to maintain.<br>
+🤖 I use GitHub Copilot, Claude, and ChatGPT in my development workflow. I’m also building agentic AI prototypes with **Python, FastAPI, and React** and sharing what I learn along the way.<br>
+💼 I’m open to **Full Stack Software Engineer** roles where I can bring my Laravel and React experience to a collaborative team.
 
-**[AI Finance Assistant](https://github.com/vandnakapoor19/ai_finance_assistant)**  
-A work-in-progress app that helps beginners understand personal finance.
-The first feature is a conversational Finance Q&A assistant.
+## 🚀 Featured Project
 
-## 🛠️ Tech stack
+**[AI Finance Assistant](https://github.com/vandnakapoor19/ai_finance_assistant)**
 
+A work-in-progress app that helps beginners understand personal finance. Its first feature is a conversational **Finance Q&A assistant**, built with React, TypeScript, and FastAPI.
+
+## 🛠️ Tech Stack
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-24292F?logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-24292F?logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-## 🌱 What I’m exploring
+**APIs & databases** · REST, GraphQL, MySQL, PostgreSQL, Oracle  
+**Developer tools & cloud** · Docker, Git, AWS S3
 
-- Designing agents for practical, everyday tasks
-- Connecting React interfaces to Python APIs
-- Sharing what works and what I’d change in each build
+## 🌱 What I’m Exploring
 
-<!-- Add your LinkedIn and articles here when you’re ready. -->
+- Designing AI agents for practical, everyday tasks
+- Connecting React interfaces to Python APIs for AI-powered features
+- Sharing what worked and what I’d change as each prototype evolves
 
+<!-- Add your LinkedIn and article links here when you’re ready. -->
 <!--
 **vandnakapoor19/vandnakapoor19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
