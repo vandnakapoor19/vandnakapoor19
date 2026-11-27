@@ -18,16 +18,42 @@
 
 A work-in-progress app that helps beginners understand personal finance. Its first feature is a conversational **Finance Q&A assistant**, built with React, TypeScript, and FastAPI.
 
-## 🛠️ Tech Stack
+## 🌐 Socials
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-24292F?logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=plastic&logo=github&logoColor=white)](https://github.com/vandnakapoor19)
+<!-- Replace YOUR_LINKEDIN_HANDLE below, then remove the comment markers.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic)](https://www.linkedin.com/in/YOUR_LINKEDIN_HANDLE/)
+-->
+
+## 💻 Tech Stack
+
+**AI Application Development**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=plastic&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=plastic&logo=fastapi&logoColor=white)
+
+**Full-Stack Engineering**  
+![React](https://img.shields.io/badge/React-20232A?style=plastic&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=plastic&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=plastic&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=plastic&logo=nextdotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=plastic&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=plastic&logo=laravel&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-475569?style=plastic)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=plastic&logo=graphql&logoColor=white)
+
+**Databases & Tools**  
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=plastic&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=plastic&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white)
+![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=plastic&logo=amazons3&logoColor=white)
+
+**Currently exploring** · Multi-agent systems · MCP · LangGraph · LLMOps
+
+## 📊 GitHub Stats
+
+![Vandna's GitHub stats](https://github-readme-stats.vercel.app/api?username=vandnakapoor19&show_icons=true&theme=dark)
 
 **Full-stack engineering**  
 PHP · Laravel · JavaScript · Next.js · REST APIs · GraphQL · MySQL · PostgreSQL · Oracle · Docker · Git · AWS S3
